@@ -1,6 +1,6 @@
 Welcome to the cucumber wiki!
 
-Let start the # Ruby  Ruby 1,  Cucumber 1,  Capybara 1,  in different browsers like  IE, and  Chrome 
+Let start the #Ruby  Ruby 1,  Cucumber 1,  Capybara 1,  in different browsers like  IE, and  Chrome 
 
 
 for this we need "java" in our system. 
