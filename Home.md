@@ -11,7 +11,7 @@ then download selenium-server-standalone-****.jar from ([selenium](www.Seleniumh
 
 then use   java -jar selenium-server-standalone-2.0a6.jar   
 
-#put cromeserver or IEdriverserver @ ruby/bin/** folder 
+put chromeserver or IEDriverserver @ ruby/bin/** folder 
 
 clone the code .
 
